@@ -1,6 +1,6 @@
 # 手工价格覆盖维护记录
 
-最后更新：2026-11-18
+最后更新：2026-12-12
 
 ## 仓库与运行方式
 
@@ -27,6 +27,7 @@
 | `gpt-6.1-sol` | $2.00 | $0.10 | 未配置 | $10.00 | 2026-09-30 按维护者指定基础价格新增 |
 | `gpt-6.2-astra` | $8.00 | $0.40 | $10.00 | $40.00 | 2026-11-18 按 OpenAI 官方价格新增；缓存写入为 30 分钟档 |
 | `gpt-6.2-sol` | $2.00 | $0.10 | $2.50 | $10.00 | 2026-11-18 按 OpenAI 官方价格新增；缓存写入为 30 分钟档 |
+| `gpt-6.3-astra` | $8.00 | $0.40 | $10.00 | $40.00 | 2026-12-12 按 [OpenAI 官方价格](https://developers.openai.com/api/docs/models/gpt-6.3-astra) 新增，缓存写入为 30 分钟档，长上下文和 Fast 价格与 GPT-6.2 Astra 相同 |
 
 前两项覆盖记录在提交 [`52baad6`](https://github.com/sanshuitmac/own-model-price-repo/commit/52baad6)，其中 `codex-auto-review` 的依据是 [Sub2API PR #5145](https://github.com/Wei-Shaw/sub2api/pull/5145)。
 
